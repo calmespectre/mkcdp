@@ -45,10 +45,49 @@ function Ubongo() {
     ];
 
     return (
-        <section className="py-24 bg-white text-gray-900" id="ubongo">
-            <div className="max-w-7xl mx-auto px-6">
+        <section className="relative isolate overflow-hidden py-24 bg-[#FBF7F0] text-gray-900" id="ubongo">
+            <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 z-0 opacity-[0.55]"
+                style={{
+                    backgroundImage:
+                        "repeating-linear-gradient(90deg, rgba(20,83,45,0.09) 0px, rgba(20,83,45,0.09) 1px, transparent 1px, transparent 22px)",
+                    WebkitMaskImage:
+                        "linear-gradient(to bottom, transparent, #000 40%, #000 65%, transparent)",
+                    maskImage:
+                        "linear-gradient(to bottom, transparent, #000 40%, #000 65%, transparent)",
+                }}
+            />
 
-                {/* Section Heading */}
+            <svg
+                viewBox="0 0 120 120"
+                aria-hidden="true"
+                className="pointer-events-none absolute z-0 -left-8 top-14 w-32 -rotate-12 opacity-40"
+            >
+                <path
+                    d="M18 76c6-30 34-54 66-50 20 3 30 20 22 34-10 17-36 24-58 18"
+                    fill="none"
+                    stroke="#7FB069"
+                    strokeWidth="7"
+                    strokeLinecap="round"
+                />
+            </svg>
+
+            <svg
+                viewBox="0 0 100 100"
+                aria-hidden="true"
+                className="pointer-events-none absolute z-0 -right-6 bottom-28 w-28 rotate-12 opacity-40"
+            >
+                <path
+                    d="M52 9c21 1 38 15 37 36-1 24-20 45-44 44C24 88 8 70 9 49 10 26 28 8 52 9Z"
+                    fill="none"
+                    stroke="#E2703A"
+                    strokeWidth="3.5"
+                    strokeLinecap="round"
+                />
+            </svg>
+
+            <div className="relative z-10 max-w-7xl mx-auto px-6">
                 <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-10 mb-16">
                     <div>
                         <p className="text-xs font-bold tracking-[2px] uppercase text-green-700 mb-4">
@@ -70,7 +109,6 @@ function Ubongo() {
                     </p>
                 </div>
 
-                {/* Featured Image */}
                 <figure className="w-full overflow-hidden rounded-2xl mb-20">
                     <img
                         src="/humanbrain.png"
@@ -80,7 +118,6 @@ function Ubongo() {
                     />
                 </figure>
 
-                {/* Challenge */}
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start mb-24">
                     <div>
                         <p className="text-xs font-bold tracking-[2px] uppercase text-green-700 mb-4">
@@ -111,7 +148,6 @@ function Ubongo() {
                     </div>
                 </div>
 
-                {/* Approach */}
                 <div className="mb-24">
                     <p className="text-xs font-bold tracking-[2px] uppercase text-green-700 mb-4">
                         OUR APPROACH
@@ -132,7 +168,7 @@ function Ubongo() {
                         {approaches.map((item) => (
                             <article
                                 key={item.num}
-                                className="group p-8 border border-gray-200 rounded-2xl bg-white hover:border-green-700 hover:shadow-lg transition-all duration-300"
+                                className="group p-8 border border-gray-200 rounded-2xl bg-[#FBF7F0] hover:border-green-700 hover:shadow-lg transition-all duration-300"
                             >
                                 <span className="inline-block text-sm font-bold text-green-700 mb-8">
                                     {item.num}
@@ -150,7 +186,6 @@ function Ubongo() {
                     </div>
                 </div>
 
-                {/* Goals */}
                 <div className="mb-24">
                     <p className="text-xs font-bold tracking-[2px] uppercase text-green-700 mb-4">
                         WHAT WE AIM FOR
@@ -174,7 +209,6 @@ function Ubongo() {
                     </div>
                 </div>
 
-                {/* Events */}
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                     <article className="p-10 rounded-2xl bg-gray-100">
                         <span className="inline-block text-xs font-bold tracking-[1.5px] uppercase mb-6">
@@ -207,7 +241,6 @@ function Ubongo() {
                         </p>
                     </article>
                 </div>
-
             </div>
         </section>
     );
