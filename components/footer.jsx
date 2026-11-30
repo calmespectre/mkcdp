@@ -185,7 +185,7 @@ export default function Footer() {
                 id="footer.brand.logo"
                 defaultValue="/mkcdp.png"
                 alt="MKCDP Logo"
-                className="h-24 w-auto rounded-full object-cover"
+                className="h-14 w-auto rounded-full object-cover"
                 wrapperClassName="inline-block"
                 circular
               />
