@@ -68,7 +68,7 @@ const Icon = {
 
 const SOCIALS = [
   { label: "Facebook", href: "https://www.facebook.com/MKCDP", Icon: Icon.Facebook },
-  { label: "Twitter", href: "https://twitter.com/MKCDP", Icon: Icon.Twitter },
+  // { label: "Twitter", href: "https://twitter.com/MKCDP", Icon: Icon.Twitter },
   {
     label: "LinkedIn",
     href: "https://ke.linkedin.com/in/mt-kilimanjaro-child-development-programme-mkcdp-869933358",
