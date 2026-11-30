@@ -65,6 +65,11 @@ const NAV_LINKS = [
     href: "/publications",
     children: [],
   },
+  {
+    label: "Ubongo",
+    href: "/ubongo",
+    children: [],
+  }
 ];
 
 const Icon = {

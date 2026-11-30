@@ -19,6 +19,7 @@ import NewsAndStories from "../components/newsandstories";
 import TakeAction from "../components/take-action";
 import AccountDashboard from "../components/account-dashboard";
 import Publications from "../components/publications";
+import Ubongo from "../components/ubongo";
 
 import PageSpacing from "../components/PageSpacing";
 
@@ -31,6 +32,7 @@ const ROUTE_TITLES = {
   "/take-action": "Take action",
   "/news-and-stories": "News & stories",
   "/publications": "Publications",
+  "/ubongo": "Ubongo",
   "/account": "My account",
   "/our-work": "Our work",
   "/program-impact": "Program impact",
@@ -290,6 +292,11 @@ function App() {
                   <Route
                     path="/publications"
                     element={<Publications />}
+                  />
+
+                  <Route
+                    path="/ubongo"
+                    element={<Ubongo />}
                   />
 
                   <Route
